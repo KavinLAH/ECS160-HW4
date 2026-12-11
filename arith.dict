@@ -1,0 +1,37 @@
+# Grammar tokens for arith
+lparen="("
+rparen=")"
+op_add="+"
+op_sub="-"
+op_mul="*"
+op_div="/"
+op_pow="^"
+
+# Whitespace (isspace)
+space=" "
+tab="\x09"
+newline="\x0a"
+
+# Number & strtod() tokens
+zero="0"
+one="1"
+neg_one="-1"
+dot="."
+exp_l="e"
+exp_u="E"
+hex_l="0x"
+hex_u="0X"
+hex_exp_l="p"
+hex_exp_u="P"
+inf_l="inf"
+inf_u="INF"
+nan_l="nan"
+nan_u="NAN"
+
+# Boundary / interesting values for arith_lib.c
+big_float="1e308"
+small_float="1e-308"
+limit_1e9="1000000000"
+limit_64="64"
+int_max="2147483647"
+ll_max="9223372036854775807"
